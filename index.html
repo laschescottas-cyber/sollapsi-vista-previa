@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<script>document.documentElement.className+=" js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sollapsi · Lic. Roxana Aiello</title>
+<meta name="description" content="Lic. Roxana Aiello, psicóloga (UBA, M.P. 85187). Atiende a niñas y niños desde los 3 años, adolescentes y adultos, y brinda orientación a madres y padres. Paso del Rey y virtual.">
+<style>
+/*
+VOICE: cálida, cercana y profesional, como Roxana en sus historias: frases cortas, voseo, sin apuro.
+IDEA: la misma mesa de papel recortado del Instagram de Sollapsi, abierta como una página.
+PICTURE: las escenas ilustradas de Sollapsi y las fotos reales del consultorio, enmarcadas como papel.
+COLOUR and TYPE: crema y papel, marrón para el texto, rosa y verde del logo como acentos; DM Serif Display + Nunito Sans.
+LAYOUT: una columna cómoda en el celular; en pantallas grandes, texto e imagen lado a lado, bandas de color a todo el ancho.
+*/
+@font-face{font-family:"DM Serif Display";src:url(fuentes/DMSerifDisplay.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(fuentes/NunitoSans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(fuentes/NunitoSans-800.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{color-scheme:light;
+  --crema:#F3ECDA;--claro:#F8F2E6;--papel:#FFFDF8;--marron:#433937;--marron-medio:#6B5D58;
+  --rosa:#DA5080;--rosa-prof:#A2224F;--rosa-suave:#F1D3CC;--verde:#328A4E;--verde-prof:#276C3D;--verde-fondo:#E3EADA;
+  --mostaza:#C08A3A;--arena:#E4DCC6;
+  --serif:"DM Serif Display",Georgia,serif;--sans:"Nunito Sans",system-ui,sans-serif;
+  --sombra:0 10px 24px rgba(67,57,55,.18);--ancho:1240px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--crema);color:var(--marron);font:600 clamp(16px,.9rem + .2vw,18px)/1.6 var(--sans);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,6.2vw,56px)}
+h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:18px}
+h3{font-size:24px;margin-bottom:6px}
+p{margin:0 0 14px}
+.acento{color:var(--rosa-prof)}
+.contenido{max-width:var(--ancho);margin:0 auto}
+.banda{padding:clamp(44px,7vw,88px) max(5vw,20px)}
+.claro{background:var(--claro)}.rosa{background:var(--rosa-suave)}.verde{background:var(--verde-fondo)}
+
+/* cabecera */
+.cabecera{position:sticky;top:0;z-index:5;background:rgba(243,236,218,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--arena)}
+.cabecera .contenido{display:flex;align-items:center;gap:14px;padding:10px max(5vw,20px)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.marca img{width:46px;height:46px;border-radius:9px;box-shadow:0 3px 8px rgba(67,57,55,.2)}
+.marca b{font-family:var(--serif);font-weight:400;font-size:22px}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;font-weight:800;font-size:15px;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--papel)}
+.boton{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:999px;background:var(--rosa-prof);color:#fff;text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 6px 14px rgba(162,34,79,.28);transition:transform .15s}
+.boton:hover{transform:translateY(-2px)}
+.boton:focus-visible,nav a:focus-visible{outline:3px solid var(--verde-prof);outline-offset:3px}
+.boton svg{width:22px;height:22px;flex:none}
+@media(max-width:760px){.cabecera .contenido{flex-wrap:wrap;gap:6px}.marca b{font-size:20px}nav{width:100%;margin:0 -8px}nav a{font-size:14px;padding:8px 10px}}
+
+/* portada: la foto del consultorio de fondo, con velo crema */
+.portada{background:linear-gradient(rgba(243,236,218,.9),rgba(243,236,218,.93)),url(img/consultorio-17.30.16-1.jpg) center/cover no-repeat}
+.portada .contenido{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.lema{font-weight:800;color:var(--rosa-prof);margin-bottom:14px}
+.bajada{font-size:19px;margin:20px 0 28px;max-width:34em}
+.datos{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.datos li{background:var(--papel);border-radius:999px;padding:7px 14px;font-size:15px;box-shadow:0 2px 6px rgba(67,57,55,.1)}
+.papel-img{background:var(--papel);padding:12px;border-radius:12px;box-shadow:var(--sombra)}
+.papel-img img{border-radius:6px;width:100%;height:auto}
+.giro-izq{transform:rotate(-1.5deg)}.giro-der{transform:rotate(1.5deg)}
+@media(max-width:760px){.portada .contenido{grid-template-columns:minmax(0,1fr)}.portada .papel-img{max-width:440px}}
+
+/* dos columnas */
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:760px){.dos{grid-template-columns:minmax(0,1fr)}.dos .papel-img{order:-1}}
+
+/* áreas */
+.grupo{margin-top:30px}
+.grupo>p.titulo-grupo{font-weight:800;color:var(--rosa-prof);margin-bottom:12px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
+.tarjeta{background:var(--papel);border-radius:16px;padding:24px 24px 20px;box-shadow:0 6px 16px rgba(67,57,55,.1)}
+.tarjeta p{margin:0}
+.tarjeta .nota{margin-top:12px;font-weight:800;color:var(--rosa-prof)}
+.tarjeta.con-foto{padding:0;overflow:hidden}
+.tarjeta.con-foto img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.tarjeta.con-foto div{padding:20px 24px 22px}
+
+/* modalidades y horarios */
+.modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-bottom:28px}
+.horario{display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;margin:8px 0 0;list-style:none}
+.horario li{white-space:nowrap}
+.horario li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--rosa);margin-right:8px;transform:translateY(-1px)}
+.rotulo{font-weight:800;color:var(--rosa-prof);margin:0}
+.verde .rotulo{color:var(--verde-prof)}
+.verde .horario li::before{background:var(--verde)}
+
+/* primera entrevista */
+.lista{padding:0;list-style:none;margin:6px 0 18px}
+.lista li{padding-left:26px;position:relative;margin-bottom:6px}
+.lista li::before{content:"";position:absolute;left:4px;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--rosa)}
+
+/* contacto */
+.contacto{text-align:left}
+.contacto .boton{margin:10px 0 22px}
+.otros{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px}
+.otros span{white-space:nowrap}
+.otros a{color:var(--verde-prof);font-weight:800;text-underline-offset:3px;text-decoration-thickness:2px;border-radius:4px;transition:color .2s ease}
+.otros a:hover{color:var(--rosa-prof)}
+.otros a:focus-visible{outline:3px solid var(--verde-prof);outline-offset:3px}
+
+/* pie */
+footer{background:var(--marron);color:var(--claro);padding:40px max(5vw,20px)}
+footer .contenido{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+footer img{width:64px;height:64px;border-radius:12px}
+footer .firma b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1}
+footer .firma span{display:block;font-size:15px;color:#F08AAE;font-weight:800;margin-top:6px}
+footer .firma small{display:block;font-size:15px;margin-top:2px}
+.aviso{max-width:var(--ancho);margin:22px auto 0;font-size:13px;opacity:.75}
+/* preguntas frecuentes */
+.faq-cat{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:8px clamp(24px,4vw,56px);padding:28px 0;border-top:1px solid var(--arena)}
+.faq-cat:first-of-type{border-top:0;padding-top:8px}
+.faq-cat>p.titulo-grupo{font-weight:800;color:var(--rosa-prof);margin:14px 0 0}
+.faq-lista{display:grid;gap:12px}
+.faq{background:var(--papel);border-radius:16px;box-shadow:0 6px 16px rgba(67,57,55,.1)}
+.faq h3{margin:0;font:800 18px/1.4 var(--sans);letter-spacing:0}
+.faq button{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;min-height:56px;padding:16px 22px;cursor:pointer;border-radius:16px;color:var(--marron);text-wrap:pretty}
+.faq button:hover{color:var(--rosa-prof)}
+.faq button:focus-visible{outline:3px solid var(--verde-prof);outline-offset:3px}
+.faq .signo{position:relative;flex:none;width:30px;height:30px;border-radius:50%;background:var(--rosa-suave)}
+.faq .signo::before,.faq .signo::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2.5px;border-radius:2px;background:var(--rosa-prof);transform:translate(-50%,-50%);transition:transform .25s}
+.faq .signo::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq.abierta .signo::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq .respuesta{display:grid;grid-template-rows:1fr}
+.js .faq .respuesta{grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .3s ease,visibility 0s linear .3s}
+.js .faq.abierta .respuesta{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .3s ease,visibility 0s}
+.faq .respuesta>div{overflow:hidden}
+.faq .respuesta p{margin:0;padding:0 22px 20px;max-width:46em}
+.faq-cierre-texto{grid-column:2}
+.faq-cierre h3{font-size:clamp(26px,3.4vw,32px);margin-bottom:10px}
+.faq-cierre p{margin:0 0 22px;max-width:38em}
+@media(max-width:760px){.faq-cat{grid-template-columns:minmax(0,1fr)}.faq-cat>p.titulo-grupo{margin-top:0}.faq h3{font-size:17px}.faq button{padding:14px 18px}.faq .respuesta p{padding:0 18px 18px}.faq-cierre-texto{grid-column:1}}
+/* ===== movimiento ===== */
+:root{--elastico:cubic-bezier(.34,1.56,.64,1);--suave:cubic-bezier(.22,1,.36,1)}
+.progreso{position:fixed;top:0;left:0;right:0;height:3px;z-index:10;background:linear-gradient(90deg,var(--rosa),var(--rosa-prof));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.cabecera{transition:box-shadow .3s ease,background-color .3s ease}
+.cabecera.con-sombra{box-shadow:0 6px 18px rgba(67,57,55,.1)}
+nav a{transition:background-color .25s ease,color .25s ease}
+nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px rgba(67,57,55,.1)}
+
+/* marcos de papel: cinta, relieve y zoom */
+.papel-img{position:relative;overflow:hidden;transition:rotate .6s var(--elastico),translate .6s var(--elastico),box-shadow .4s ease,opacity .8s var(--suave)}
+.papel-img::before{content:"";position:absolute;top:0;left:50%;width:96px;height:24px;margin-left:-48px;z-index:1;background:rgba(241,211,204,.78);border-radius:2px;rotate:-3deg;box-shadow:0 1px 3px rgba(67,57,55,.12);pointer-events:none}
+.giro-der::before{rotate:3deg}
+.papel-img img{transition:transform .9s var(--suave)}
+.giro-izq{transform:none;rotate:-1.5deg}.giro-der{transform:none;rotate:1.5deg}
+@media(hover:hover){
+  .papel-img:hover{rotate:0deg;translate:0 -8px;box-shadow:0 22px 40px rgba(67,57,55,.22)}
+  .papel-img:hover img{transform:scale(1.045)}
+}
+
+/* tarjetas, píldoras y botones */
+.tarjeta{transition:translate .5s var(--elastico),box-shadow .35s ease,opacity .8s var(--suave),scale .3s var(--elastico)}
+.tarjeta.con-foto img{transition:transform .9s var(--suave)}
+@media(hover:hover){
+  .tarjeta:hover{translate:0 -6px;box-shadow:0 16px 30px rgba(67,57,55,.15)}
+  .tarjeta.con-foto:hover img{transform:scale(1.04)}
+  .datos li:hover{translate:0 -3px;box-shadow:0 6px 12px rgba(67,57,55,.14)}
+  .horario li:hover::before{scale:1.5}
+  .faq:hover{box-shadow:0 10px 22px rgba(67,57,55,.13)}
+}
+.datos li{transition:translate .4s var(--elastico),box-shadow .3s ease,opacity .8s var(--suave)}
+.horario li::before{transition:scale .35s var(--elastico)}
+.faq{transition:box-shadow .3s ease,translate .8s var(--suave),opacity .8s var(--suave)}
+.boton{transition:transform .45s var(--elastico),box-shadow .3s ease,translate .8s var(--suave),opacity .8s var(--suave)}
+.boton:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 22px rgba(162,34,79,.32)}
+.boton:active{transform:scale(.96);transition-duration:.12s}
+.boton svg{transition:rotate .45s var(--elastico)}
+.boton:hover svg{rotate:-12deg}
+.tarjeta:active{scale:.985}
+
+/* aparición al hacer scroll (solo con JS y sin movimiento reducido) */
+.anim .revelar{opacity:0;translate:0 28px}
+.anim .revelar.visible{opacity:1;translate:0 0}
+.anim .rv-txt{transition:opacity .8s var(--suave) var(--d,0s),translate .8s var(--suave) var(--d,0s)}
+.anim .papel-img.revelar{translate:0 40px;rotate:-5deg}
+.anim .giro-der.revelar{rotate:5deg}
+.anim .papel-img.revelar.visible{translate:0 0;rotate:-1.5deg}
+.anim .giro-der.revelar.visible{rotate:1.5deg}
+.anim .papel-img.revelar:not(.listo){transition-delay:var(--d,0s),var(--d,0s),0s,var(--d,0s)}
+.anim .tarjeta.revelar:not(.listo){transition-delay:var(--d,0s),0s,var(--d,0s),0s}
+.anim .faq.revelar:not(.listo){transition-delay:0s,var(--d,0s),var(--d,0s)}
+.anim .boton.revelar:not(.listo){transition-delay:0s,0s,var(--d,0s),var(--d,0s)}
+.anim .datos li.revelar:not(.listo){transition-delay:var(--d,0s),0s,var(--d,0s)}
+@media(hover:hover){.anim .papel-img.revelar.visible:hover{rotate:0deg;translate:0 -8px}}
+@media (prefers-reduced-motion:reduce){.progreso{display:none}.papel-img:hover img,.tarjeta.con-foto:hover img{transform:none}}
+/* ===== adaptable a todas las pantallas ===== */
+@media(min-width:1600px){:root{--ancho:1360px}h1{font-size:62px}h2{font-size:48px}.bajada{font-size:20px}}
+.cabecera .contenido{position:relative}
+.menu-boton{display:none;margin-left:auto;align-items:center;gap:10px;min-height:44px;padding:8px 16px;border:0;border-radius:999px;background:var(--papel);color:var(--marron);font:800 15px var(--sans);cursor:pointer;box-shadow:0 2px 6px rgba(67,57,55,.1);transition:background-color .25s ease}
+.menu-boton:focus-visible{outline:3px solid var(--verde-prof);outline-offset:3px}
+.menu-boton .rayas{position:relative;width:18px;height:12px}
+.menu-boton .rayas span{position:absolute;left:0;width:100%;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s var(--elastico,ease),opacity .2s ease}
+.menu-boton .rayas span:nth-child(1){top:0}.menu-boton .rayas span:nth-child(2){top:4.75px}.menu-boton .rayas span:nth-child(3){bottom:0}
+.menu-abierto .menu-boton .rayas span:nth-child(1){transform:translateY(4.75px) rotate(45deg)}
+.menu-abierto .menu-boton .rayas span:nth-child(2){opacity:0}
+.menu-abierto .menu-boton .rayas span:nth-child(3){transform:translateY(-4.75px) rotate(-45deg)}
+@media(max-width:1179px){
+  .js .menu-boton{display:inline-flex}
+  .js .cabecera .contenido{flex-wrap:nowrap}
+  .js nav{position:absolute;left:0;right:0;top:100%;width:auto;margin:0;flex-direction:column;gap:2px;overflow:visible;padding:10px max(5vw,20px) 20px;background:var(--crema);border-bottom:1px solid var(--arena);box-shadow:0 14px 24px rgba(67,57,55,.12);visibility:hidden;opacity:0;translate:0 -10px;transition:opacity .25s ease,translate .3s ease,visibility 0s linear .3s}
+  .js .menu-abierto nav{visibility:visible;opacity:1;translate:0 0;transition:opacity .25s ease,translate .3s ease,visibility 0s}
+  .js nav a{font-size:17px;padding:12px 16px;max-width:520px}
+}
+@media(max-width:900px){.portada .contenido,.dos{gap:28px}}
+@media(max-width:380px){.boton{padding:12px 20px;font-size:16px}.marca b{font-size:19px}.marca img{width:40px;height:40px}}
+</style>
+</head>
+<body>
+<div class="progreso" aria-hidden="true"></div>
+
+<header class="cabecera">
+  <div class="contenido">
+    <a class="marca" href="#inicio" aria-label="Sollapsi, inicio"><img src="img/logo-sollapsi.png" alt="Logo de Sol La PSI, Espacio Terapéutico Integral" width="46" height="46"><b>Sollapsi</b></a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal"><span class="rayas" aria-hidden="true"><span></span><span></span><span></span></span>Menú</button>
+    <nav aria-label="Secciones" id="menu-principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#areas">Áreas</a>
+      <a href="#modalidades">Modalidades</a>
+      <a href="#consultorio">Consultorio</a>
+      <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
+      <a href="#primera-entrevista">Primera entrevista</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="banda portada" id="inicio">
+  <div class="contenido">
+    <div>
+      <p class="lema">Sollapsi · Espacio terapéutico integral</p>
+      <h1>Un espacio para pensar lo que te pasa, en cada etapa de la vida</h1>
+      <p class="bajada">Soy la Lic. Roxana Aiello, psicóloga (UBA, M.P. 85187). Atiendo a niñas y niños desde los 3 años, adolescentes y adultos, y brindo orientación a madres y padres. En Paso del Rey y en forma virtual.</p>
+      <a class="boton" href="https://wa.me/5491166717535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>Escribime por WhatsApp</a>
+      <ul class="datos" aria-label="Datos profesionales">
+        <li>Lic. en Psicología (UBA)</li><li>M.P. 85187</li><li>Paso del Rey (partido de Moreno)</li><li>Atención virtual</li>
+      </ul>
+    </div>
+    <figure class="papel-img giro-der" style="margin:0"><img src="img/escena-bienvenida.jpg" alt="Ilustración de papel recortado: una persona da la bienvenida junto a una puerta abierta" width="1200" height="900"></figure>
+  </div>
+</section>
+
+<section class="banda claro" id="sobre-mi">
+  <div class="contenido dos">
+    <div>
+      <h2>Sobre mí</h2>
+      <p>Soy Roxana Aiello, licenciada en Psicología por la Universidad de Buenos Aires (M.P. 85187, Colegio de Psicólogos, Distrito XIV). Tengo más de diez años de trayectoria en consultorio, en equipos interdisciplinarios y en equipos de acompañamiento escolar.</p>
+      <p>Trabajo desde el psicoanálisis, con una mirada amplia e integral que también considera otros marcos teóricos. Por eso Sollapsi es un espacio terapéutico integral: cada consulta se piensa con la persona y con su historia.</p>
+      <p>Atiendo a niñas y niños desde los 3 años, adolescentes y adultos. Hoy tengo un interés especial en el trabajo con adolescentes. Además, estoy cursando la Licenciatura en Psicopedagogía en la Universidad Kennedy.</p>
+    </div>
+    <figure class="papel-img giro-izq" style="margin:0"><img src="img/escena-acompanar.jpg" alt="Ilustración de papel recortado: una persona adulta se agacha a la altura de un chico" width="1200" height="900" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="banda" id="areas">
+  <div class="contenido">
+    <h2>Áreas de atención</h2>
+    <div class="grupo">
+      <p class="titulo-grupo">A quiénes atiendo</p>
+      <div class="tarjetas">
+        <article class="tarjeta con-foto"><img src="img/consultorio-17.30.19-1.jpg" alt="Mesa de trabajo y estanterías con juegos del consultorio" width="1280" height="960" loading="lazy"><div><h3>Niñas y niños</h3><p>Psicoterapia desde los 3 años, con entrevistas con madres y padres al comenzar y durante el tratamiento.</p></div></article>
+        <article class="tarjeta"><h3>Adolescentes</h3><p>Un espacio propio para pensar lo que les pasa, con la participación de la familia cuando hace falta.</p></article>
+        <article class="tarjeta"><h3>Adultos</h3><p>Psicoterapia individual, presencial o virtual.</p></article>
+      </div>
+    </div>
+    <div class="grupo">
+      <p class="titulo-grupo">También</p>
+      <div class="tarjetas">
+        <article class="tarjeta"><h3>Orientación a madres y padres</h3><p>Entrevistas al inicio, entrevistas de seguimiento y orientación en la crianza. En algunos casos también participan otros familiares, como abuelas, abuelos, tías o tíos.</p></article>
+        <article class="tarjeta"><h3>Acompañamiento a personas con CUD</h3><p>Psicoterapia y orientación a la familia, desde los 3 años, en el consultorio y en forma virtual cuando es posible. Trabajo en forma particular y por obra social a través del CUD. Para empezar, necesito una orden médica que indique Psicología y el período solicitado, y el instructivo de tu obra social. Con eso completo los formularios y envío la documentación que pide, además de los informes y planes de tratamiento.</p><p class="nota">Los requisitos y la cobertura dependen de cada obra social, así que conviene consultarla antes de empezar.</p></article>
+        <article class="tarjeta"><h3>Situaciones judicializadas</h3><p>Asesoría y tratamiento de casos judicializados. Me suelen derivar abogadas, abogados, colegas y equipos.</p><p class="nota">No realizo pericias de parte.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="banda rosa" id="modalidades">
+  <div class="contenido">
+    <h2>Modalidades</h2>
+    <div class="modos">
+      <article class="tarjeta"><h3>Presencial</h3><p>En Paso del Rey, partido de Moreno.</p></article>
+      <article class="tarjeta"><h3>Virtual</h3><p>También para personas de otras provincias y del exterior.</p></article>
+    </div>
+    <h3 id="horarios">Horarios</h3>
+    <p class="rotulo">Horario general</p>
+    <ul class="horario"><li>martes de 10 a 20 h</li><li>miércoles de 10 a 20 h</li><li>jueves de 16 a 21 h</li><li>sábado de 16 a 20 h</li></ul>
+  </div>
+</section>
+
+<section class="banda claro" id="consultorio">
+  <div class="contenido dos">
+    <div>
+      <h2>El consultorio</h2>
+      <p>Atiendo en forma presencial en Paso del Rey, partido de Moreno.</p>
+      <p class="rotulo">Atención presencial en Paso del Rey</p>
+      <ul class="horario"><li>martes de 9 a 20 h</li><li>jueves de 16 a 21 h</li><li>sábado de 16 a 20 h</li></ul>
+    </div>
+    <figure class="papel-img giro-der" style="margin:0"><img src="img/consultorio-17.30.20.jpg" alt="El consultorio de Paso del Rey: mesa de madera, estanterías blancas y ventanal luminoso" width="1280" height="960" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="banda rosa" id="preguntas-frecuentes">
+  <div class="contenido">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-cat" role="group" aria-labelledby="faq-cat-1">
+      <p class="titulo-grupo" id="faq-cat-1">Atención psicológica</p>
+      <div class="faq-lista">
+        <div class="faq"><h3><button type="button" id="faq-p1" aria-expanded="false" aria-controls="faq-r1">¿A quién está dirigida la atención psicológica?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r1" role="region" aria-labelledby="faq-p1"><div><p>Atiendo a niñas y niños desde los 3 años, adolescentes y adultos, y brindo orientación a madres y padres, acompañando distintas etapas de la vida y sus desafíos emocionales.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p2" aria-expanded="false" aria-controls="faq-r2">¿Cuándo es recomendable comenzar terapia?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r2" role="region" aria-labelledby="faq-p2"><div><p>No es necesario atravesar una situación extrema para consultar. Si sentís angustia, ansiedad, dificultades en tus relaciones, cambios emocionales o simplemente necesitás un espacio para hablar, la terapia puede ayudarte.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p3" aria-expanded="false" aria-controls="faq-r3">¿Cómo sé si necesito ayuda psicológica?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r3" role="region" aria-labelledby="faq-p3"><div><p>Si una situación te genera malestar, afecta tu vida cotidiana o sentís que necesitás comprender mejor lo que te pasa, consultar puede ser un buen primer paso.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p4" aria-expanded="false" aria-controls="faq-r4">¿Puedo consultar por un niño o adolescente?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r4" role="region" aria-labelledby="faq-p4"><div><p>Sí. Podés escribirme para que conversemos sobre la situación que te preocupa y evaluemos cuál es el acompañamiento más adecuado.</p></div></div></div>
+      </div>
+    </div>
+    <div class="faq-cat" role="group" aria-labelledby="faq-cat-2">
+      <p class="titulo-grupo" id="faq-cat-2">Modalidad de atención</p>
+      <div class="faq-lista">
+        <div class="faq"><h3><button type="button" id="faq-p5" aria-expanded="false" aria-controls="faq-r5">¿Dónde atendés?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r5" role="region" aria-labelledby="faq-p5"><div><p>Atiendo en forma presencial en Paso del Rey (partido de Moreno) y también en forma virtual.</p></div></div></div>
+        <!-- VALIDAR CON ROXANA: plataforma de videollamada y horario de atención virtual (pendientes en la ficha). -->
+        <div class="faq"><h3><button type="button" id="faq-p6" aria-expanded="false" aria-controls="faq-r6">¿Cómo funcionan las sesiones virtuales?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r6" role="region" aria-labelledby="faq-p6"><div><p>Las consultas virtuales permiten realizar el encuentro a distancia mediante una plataforma de videollamada, coordinando previamente el horario.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p7" aria-expanded="false" aria-controls="faq-r7">¿Cómo puedo solicitar un turno?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r7" role="region" aria-labelledby="faq-p7"><div><p>Escribime por WhatsApp para consultar disponibilidad y coordinar una primera entrevista.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p8" aria-expanded="false" aria-controls="faq-r8">¿Cuánto dura una sesión?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r8" role="region" aria-labelledby="faq-p8"><div><p>Las sesiones duran 45 minutos. La primera entrevista puede durar hasta una hora.</p></div></div></div>
+      </div>
+    </div>
+    <div class="faq-cat" role="group" aria-labelledby="faq-cat-3">
+      <p class="titulo-grupo" id="faq-cat-3">Atención especializada</p>
+      <div class="faq-lista">
+        <div class="faq"><h3><button type="button" id="faq-p9" aria-expanded="false" aria-controls="faq-r9">¿Atendés a personas con Certificado Único de Discapacidad (CUD)?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r9" role="region" aria-labelledby="faq-p9"><div><p>Sí. Acompaño a personas con discapacidad con psicoterapia y orientación a la familia, desde los 3 años, en forma particular o por obra social a través del CUD. Los requisitos y la cobertura dependen de cada obra social. Para conocer las posibilidades de atención, te recomiendo hacer una consulta inicial.</p></div></div></div>
+        <!-- VALIDAR CON ROXANA: la frase «Cada caso requiere una evaluación particular…» no está en la ficha. -->
+        <div class="faq"><h3><button type="button" id="faq-p10" aria-expanded="false" aria-controls="faq-r10">¿Atendés situaciones judicializadas?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r10" role="region" aria-labelledby="faq-p10"><div><p>Sí. Brindo asesoría y tratamiento de casos judicializados. Cada caso requiere una evaluación particular para determinar el tipo de intervención profesional correspondiente. No realizo pericias de parte.</p></div></div></div>
+        <!-- VALIDAR CON ROXANA: «conductuales» y «escolares» no figuran en la ficha. -->
+        <div class="faq"><h3><button type="button" id="faq-p11" aria-expanded="false" aria-controls="faq-r11">¿Los padres pueden consultar por dificultades emocionales o conductuales de sus hijos?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r11" role="region" aria-labelledby="faq-p11"><div><p>Sí. Las familias pueden solicitar orientación ante dificultades emocionales, conductuales, escolares o vinculares que involucren a niños y adolescentes.</p></div></div></div>
+      </div>
+    </div>
+    <div class="faq-cat" role="group" aria-labelledby="faq-cat-4">
+      <p class="titulo-grupo" id="faq-cat-4">Confidencialidad y consultas</p>
+      <div class="faq-lista">
+        <!-- VALIDAR CON ROXANA: redacción sobre confidencialidad y sus límites. -->
+        <div class="faq"><h3><button type="button" id="faq-p12" aria-expanded="false" aria-controls="faq-r12">¿Lo que hablo en terapia es confidencial?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r12" role="region" aria-labelledby="faq-p12"><div><p>Sí. La confidencialidad es un principio fundamental del trabajo psicológico, dentro de los límites y excepciones establecidos por las normas profesionales y legales vigentes.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p13" aria-expanded="false" aria-controls="faq-r13">¿Puedo hacer una consulta antes de comenzar terapia?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r13" role="region" aria-labelledby="faq-p13"><div><p>¡Por supuesto! Escribime, contame brevemente qué necesitás y te doy información sobre las modalidades de atención.</p></div></div></div>
+        <!-- VALIDAR CON ROXANA: modalidades de pago por obra social (pendiente en la ficha). Honorarios: no se publican. -->
+        <div class="faq"><h3><button type="button" id="faq-p14" aria-expanded="false" aria-controls="faq-r14">¿Cómo puedo conocer los honorarios?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r14" role="region" aria-labelledby="faq-p14"><div><p>Podés consultar los valores y las modalidades de pago directamente por WhatsApp.</p></div></div></div>
+      </div>
+    </div>
+    <div class="faq-cat faq-cierre">
+      <div class="faq-cierre-texto">
+        <h3>¿Tenés alguna otra consulta?</h3>
+        <p>Si necesitás más información sobre la atención o querés consultar por un turno, podés escribirme directamente.</p>
+        <a class="boton" href="https://wa.me/5491166717535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>Escribime por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="banda" id="primera-entrevista">
+  <div class="contenido dos">
+    <figure class="papel-img giro-izq" style="margin:0"><img src="img/consultorio-17.30.18-1.jpg" alt="Mesa del consultorio con luz de la tarde y estanterías con juegos" width="1280" height="960" loading="lazy"></figure>
+    <div>
+      <h2>Primera entrevista</h2>
+      <p>Para coordinar la primera entrevista, escribime por WhatsApp y contame:</p>
+      <ul class="lista">
+        <li>tu nombre,</li>
+        <li>tu teléfono,</li>
+        <li>para quién es la consulta (niña o niño, adolescente, adulto o familia)</li>
+        <li>y si preferís presencial o virtual.</li>
+      </ul>
+      <p>Si es para una niña o un niño, sumame el turno en que va a la escuela.</p>
+      <p>La primera entrevista puede durar hasta una hora. Las sesiones duran 45 minutos.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="banda verde" id="contacto">
+  <div class="contenido dos contacto">
+    <div>
+      <h2>¿Querés consultar?</h2>
+      <p>Escribime por WhatsApp y te cuento cómo es la primera entrevista.</p>
+      <a class="boton" href="https://wa.me/5491166717535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>Escribime por WhatsApp</a>
+      <p class="rotulo">Respuesta a mensajes de WhatsApp</p>
+      <ul class="horario" style="margin-bottom:22px"><li>lunes a sábado de 7 a 21 h</li></ul>
+      <div class="otros"><span>WhatsApp: 11 6671-7535</span><span>Correo: lic.roxanaaiello@gmail.com</span><span>Instagram: <a href="https://www.instagram.com/sollapsi/" target="_blank" rel="noopener">@sollapsi</a></span></div>
+    </div>
+    <figure class="papel-img giro-der" style="margin:0"><img src="img/escena-contacto.jpg" alt="Ilustración de papel recortado: una persona mira el celular y recibe una respuesta" width="1200" height="900" loading="lazy"></figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="contenido">
+    <img src="img/logo-sollapsi.png" alt="Logo de Sol La PSI" width="64" height="64" loading="lazy">
+    <div class="firma">
+      <b>Lic. Roxana Aiello</b>
+      <span>Psicóloga · M.P. 85187</span>
+      <small>Presencial en Paso del Rey y virtual</small>
+    </div>
+  </div>
+  <p class="aviso">Vista previa para revisión. Todavía no está publicada.</p>
+</footer>
+
+<script>
+(function(){
+  var botones=[].slice.call(document.querySelectorAll('.faq button'));
+  botones.forEach(function(b,i){
+    b.addEventListener('click',function(){
+      var abierta=b.getAttribute('aria-expanded')==='true';
+      b.setAttribute('aria-expanded',String(!abierta));
+      b.closest('.faq').classList.toggle('abierta',!abierta);
+    });
+    b.addEventListener('keydown',function(e){
+      var j={ArrowDown:i+1,ArrowUp:i-1,Home:0,End:botones.length-1}[e.key];
+      if(j===undefined)return;
+      e.preventDefault();
+      botones[(j+botones.length)%botones.length].focus();
+    });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var raiz=document.documentElement;
+  var reducido=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var cabecera=document.querySelector('.cabecera');
+  var barra=document.querySelector('.progreso');
+
+  /* barra de lectura y sombra de la cabecera */
+  var pendiente=false;
+  function alScroll(){
+    if(pendiente)return; pendiente=true;
+    requestAnimationFrame(function(){
+      pendiente=false;
+      var alto=raiz.scrollHeight-innerHeight;
+      barra.style.transform='scaleX('+(alto>0?Math.min(1,scrollY/alto):0)+')';
+      cabecera.classList.toggle('con-sombra',scrollY>8);
+    });
+  }
+  addEventListener('scroll',alScroll,{passive:true}); addEventListener('resize',alScroll); alScroll();
+
+  /* sección activa en el menú */
+  var nav=document.querySelector('nav');
+  var enlaces={};
+  [].forEach.call(nav.querySelectorAll('a[href^="#"]'),function(a){enlaces[a.getAttribute('href').slice(1)]=a;});
+  function marcar(id){
+    for(var k in enlaces){
+      var a=enlaces[k], si=(k===id);
+      a.classList.toggle('activa',si);
+      if(si)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+    }
+    var a=enlaces[id];
+    if(a&&nav.scrollWidth>nav.clientWidth){
+      nav.scrollTo({left:a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2,behavior:reducido.matches?'auto':'smooth'});
+    }
+  }
+  if('IntersectionObserver' in window){
+    var obsSec=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting)marcar(e.target.id);});
+    },{rootMargin:'-40% 0px -55% 0px'});
+    [].forEach.call(document.querySelectorAll('main section[id]'),function(sec){obsSec.observe(sec);});
+  }
+
+  /* aparición escalonada al hacer scroll */
+  if(reducido.matches||!('IntersectionObserver' in window))return;
+  var grupos=[
+    '.lema','h1','.bajada','.portada .boton','.datos li',
+    'main h2','main section > .contenido > h3','.titulo-grupo','.rotulo',
+    '.dos > div > p','.dos > div > ul.lista li','.horario li','.otros span',
+    '.papel-img','.tarjeta','.faq','.faq-cierre-texto > *','.contacto .boton'
+  ];
+  var elementos=[];
+  grupos.forEach(function(sel){
+    [].forEach.call(document.querySelectorAll(sel),function(el){
+      if(elementos.indexOf(el)<0&&!el.closest('.respuesta')){el.classList.add('revelar');if(!el.matches('.papel-img,.tarjeta,.faq,.boton,.datos li'))el.classList.add('rv-txt');elementos.push(el);}
+    });
+  });
+  /* retraso según el orden dentro de su contenedor */
+  var cuenta=new Map();
+  elementos.forEach(function(el){
+    var padre=el.parentElement, n=cuenta.get(padre)||0;
+    cuenta.set(padre,n+1);
+    el.style.setProperty('--d',Math.min(n,6)*0.08+'s');
+  });
+  raiz.classList.add('anim');
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target; el.classList.add('visible'); obs.unobserve(el);
+      setTimeout(function(){el.classList.add('listo');},1200);
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:0.12});
+  elementos.forEach(function(el){obs.observe(el);});
+  /* si alguien salta con el teclado a un elemento oculto, se muestra al instante */
+  document.addEventListener('focusin',function(e){
+    var el=e.target.closest('.revelar');
+    if(el&&!el.classList.contains('visible')){el.classList.add('visible','listo');obs.unobserve(el);}
+  });
+})();
+</script>
+
+<script>
+{
+  const cab=document.querySelector('.cabecera'), btn=cab.querySelector('.menu-boton'), menu=document.getElementById('menu-principal');
+  const angosto=window.matchMedia('(max-width:1179px)');
+  function abrir(si){
+    cab.classList.toggle('menu-abierto',si);
+    btn.setAttribute('aria-expanded',String(si));
+  }
+  btn.addEventListener('click',()=>{abrir(btn.getAttribute('aria-expanded')!=='true'); if(btn.getAttribute('aria-expanded')==='true')menu.querySelector('a').focus();});
+  menu.addEventListener('click',e=>{if(e.target.closest('a'))abrir(false);});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cab.classList.contains('menu-abierto')){abrir(false);btn.focus();}});
+  document.addEventListener('click',e=>{if(!cab.contains(e.target))abrir(false);});
+  angosto.addEventListener('change',()=>abrir(false));
+}
+</script>
+
+</body>
+</html>
