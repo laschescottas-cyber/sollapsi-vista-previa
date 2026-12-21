@@ -6,7 +6,7 @@
 <script>document.documentElement.className+=" js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sollapsi · Lic. Roxana Aiello</title>
-<meta name="description" content="Lic. Roxana Aiello, psicóloga (UBA, M.P. 85187). Atiende a niñas y niños desde los 3 años, adolescentes y adultos, y brinda orientación a madres y padres. Paso del Rey y virtual.">
+<meta name="description" content="Lic. Roxana Aiello, psicóloga (UBA, M.P. 85187). Atiende a niñas y niños desde los 3 años, adolescentes y adultos, brinda orientación a madres y padres y acompaña casos judicializados. Paso del Rey, San Antonio de Padua y virtual.">
 <style>
 /*
 VOICE: cálida, cercana y profesional, como Roxana en sus historias: frases cortas, voseo, sin apuro.
@@ -211,6 +211,21 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
 }
 @media(max-width:900px){.portada .contenido,.dos{gap:28px}}
 @media(max-width:380px){.boton{padding:12px 20px;font-size:16px}.marca b{font-size:19px}.marca img{width:40px;height:40px}}
+/* casos judicializados: tarjeta destacada */
+.tarjeta.judicial{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding:clamp(26px,3.4vw,40px);box-shadow:var(--sombra)}
+.judicial h3{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+.judicial-texto p+p{margin-top:14px}
+.judicial-aparte{background:var(--rosa-suave);border-radius:14px;padding:22px 22px 20px}
+.judicial-subtitulo{font-weight:800;color:var(--rosa-prof);margin:0 0 8px!important}
+.judicial .nota{margin-top:14px}
+.judicial-aclaracion{margin-top:6px!important;font-size:.92em}
+@media(max-width:860px){.tarjeta.judicial{grid-template-columns:minmax(0,1fr)}}
+.requisitos{margin:10px 0 12px}
+.requisitos ul{list-style:none;padding:0;margin:6px 0 4px}
+.requisitos ul li{padding-left:20px;margin-bottom:4px}
+.requisitos ul li::before{width:7px;height:7px;top:.7em;left:4px;background:var(--verde)}
+.tarjeta .requisitos+p{margin-top:0}
+.horario+.rotulo{margin-top:22px}
 </style>
 </head>
 <body>
@@ -238,10 +253,10 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
     <div>
       <p class="lema">Sollapsi · Espacio terapéutico integral</p>
       <h1>Un espacio para pensar lo que te pasa, en cada etapa de la vida</h1>
-      <p class="bajada">Soy la Lic. Roxana Aiello, psicóloga (UBA, M.P. 85187). Atiendo a niñas y niños desde los 3 años, adolescentes y adultos, y brindo orientación a madres y padres. En Paso del Rey y en forma virtual.</p>
+      <p class="bajada">Soy la Lic. Roxana Aiello, psicóloga (UBA, M.P. 85187). Trabajo en psicología clínica con niñas y niños desde los 3 años, adolescentes y adultos, brindo orientación a madres y padres y acompaño casos judicializados. Atiendo en Paso del Rey, en San Antonio de Padua y en forma virtual.</p>
       <a class="boton" href="https://wa.me/5491166717535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>Escribime por WhatsApp</a>
       <ul class="datos" aria-label="Datos profesionales">
-        <li>Lic. en Psicología (UBA)</li><li>M.P. 85187</li><li>Paso del Rey (partido de Moreno)</li><li>Atención virtual</li>
+        <li>Lic. en Psicología (UBA)</li><li>M.P. 85187</li><li>Paso del Rey (partido de Moreno)</li><li>San Antonio de Padua</li><li>Atención virtual</li><li>Casos judicializados</li>
       </ul>
     </div>
     <figure class="papel-img giro-der" style="margin:0"><img src="img/escena-bienvenida.jpg" alt="Ilustración de papel recortado: una persona da la bienvenida junto a una puerta abierta" width="1200" height="900"></figure>
@@ -253,7 +268,7 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
     <div>
       <h2>Sobre mí</h2>
       <p>Soy Roxana Aiello, licenciada en Psicología por la Universidad de Buenos Aires (M.P. 85187, Colegio de Psicólogos, Distrito XIV). Tengo más de diez años de trayectoria en consultorio, en equipos interdisciplinarios y en equipos de acompañamiento escolar.</p>
-      <p>Trabajo desde el psicoanálisis, con una mirada amplia e integral que también considera otros marcos teóricos. Por eso Sollapsi es un espacio terapéutico integral: cada consulta se piensa con la persona y con su historia.</p>
+      <p>Trabajo desde el psicoanálisis, con una mirada amplia e integral que también considera otros marcos teóricos. Por eso Sollapsi es un espacio terapéutico integral: cada consulta se piensa con la persona y con su historia. Además de la clínica, brindo asesoría y tratamiento de casos judicializados, un área en la que tengo experiencia y en la que me suelen derivar abogadas, abogados, colegas y equipos.</p>
       <p>Atiendo a niñas y niños desde los 3 años, adolescentes y adultos. Hoy tengo un interés especial en el trabajo con adolescentes. Además, estoy cursando la Licenciatura en Psicopedagogía en la Universidad Kennedy.</p>
     </div>
     <figure class="papel-img giro-izq" style="margin:0"><img src="img/escena-acompanar.jpg" alt="Ilustración de papel recortado: una persona adulta se agacha a la altura de un chico" width="1200" height="900" loading="lazy"></figure>
@@ -271,12 +286,39 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
         <article class="tarjeta"><h3>Adultos</h3><p>Psicoterapia individual, presencial o virtual.</p></article>
       </div>
     </div>
+    <div class="grupo" id="judicializados">
+      <p class="titulo-grupo">Casos judicializados</p>
+      <article class="tarjeta judicial">
+        <div class="judicial-texto">
+          <h3>Situaciones judicializadas</h3>
+          <p>Brindo atención psicológica y acompañamiento profesional en situaciones judicializadas: asesoría y tratamiento de casos judicializados, con intervenciones pensadas para las necesidades de cada caso y atentas a lo que viven las niñas y los niños, los adolescentes y los adultos involucrados.</p>
+          <p>Cuando hay una causa, ofrezco un espacio para acompañar al niño, al adolescente o a la familia: escuchar lo que están viviendo y buscar juntos cómo atravesarlo.</p>
+        </div>
+        <aside class="judicial-aparte">
+          <p class="judicial-subtitulo">Si sos abogada, abogado o parte de un equipo</p>
+          <p>Me suelen derivar abogadas, abogados, colegas y equipos. Podés escribirme por WhatsApp para orientar a una familia o conocer cómo trabajo.</p>
+          <p class="nota">No realizo pericias de parte.</p>
+          <p class="judicial-aclaracion">Una pericia es una evaluación que pide un juzgado, con otro objetivo. Son funciones distintas y conviene que estén separadas.</p>
+        </aside>
+      </article>
+    </div>
     <div class="grupo">
       <p class="titulo-grupo">También</p>
       <div class="tarjetas">
         <article class="tarjeta"><h3>Orientación a madres y padres</h3><p>Entrevistas al inicio, entrevistas de seguimiento y orientación en la crianza. En algunos casos también participan otros familiares, como abuelas, abuelos, tías o tíos.</p></article>
-        <article class="tarjeta"><h3>Acompañamiento a personas con CUD</h3><p>Psicoterapia y orientación a la familia, desde los 3 años, en el consultorio y en forma virtual cuando es posible. Trabajo en forma particular y por obra social a través del CUD. Para empezar, necesito una orden médica que indique Psicología y el período solicitado, y el instructivo de tu obra social. Con eso completo los formularios y envío la documentación que pide, además de los informes y planes de tratamiento.</p><p class="nota">Los requisitos y la cobertura dependen de cada obra social, así que conviene consultarla antes de empezar.</p></article>
-        <article class="tarjeta"><h3>Situaciones judicializadas</h3><p>Asesoría y tratamiento de casos judicializados. Me suelen derivar abogadas, abogados, colegas y equipos.</p><p class="nota">No realizo pericias de parte.</p></article>
+        <article class="tarjeta"><h3>Acompañamiento a personas con CUD</h3><p>Psicoterapia y orientación a la familia, desde los 3 años, en el consultorio y en forma virtual cuando es posible. Trabajo en forma particular y por obra social a través del CUD. Para empezar, necesito:</p>
+          <ul class="lista requisitos">
+            <li>una orden médica que indique:
+              <ul>
+                <li>especialidad: Psicología,</li>
+                <li>cantidad de sesiones solicitadas,</li>
+                <li>período solicitado (por ejemplo: enero a diciembre de <span class="anio-ejemplo">2027</span>);</li>
+              </ul>
+            </li>
+            <li>el instructivo de tu obra social.</li>
+          </ul>
+          <!-- AÑO DEL EJEMPLO: se cambia en <span class="anio-ejemplo">, en este único lugar. -->
+          <p>Con eso completo los formularios y envío la documentación que pide, además de los informes y planes de tratamiento.</p><p class="nota">Los requisitos y la cobertura dependen de cada obra social, así que conviene consultarla antes de empezar.</p></article>
       </div>
     </div>
   </div>
@@ -286,7 +328,7 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
   <div class="contenido">
     <h2>Modalidades</h2>
     <div class="modos">
-      <article class="tarjeta"><h3>Presencial</h3><p>En Paso del Rey, partido de Moreno.</p></article>
+      <article class="tarjeta"><h3>Presencial</h3><p>En Paso del Rey, partido de Moreno, y en San Antonio de Padua, donde atiendo desde hace muchos años.</p></article>
       <article class="tarjeta"><h3>Virtual</h3><p>También para personas de otras provincias y del exterior.</p></article>
     </div>
     <h3 id="horarios">Horarios</h3>
@@ -299,9 +341,12 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
   <div class="contenido dos">
     <div>
       <h2>El consultorio</h2>
-      <p>Atiendo en forma presencial en Paso del Rey, partido de Moreno.</p>
+      <p>Atiendo en forma presencial en dos lugares: en Paso del Rey, partido de Moreno, y en San Antonio de Padua, donde trabajo desde hace muchos años y que a muchas personas les queda más cerca.</p>
       <p class="rotulo">Atención presencial en Paso del Rey</p>
       <ul class="horario"><li>martes de 9 a 20 h</li><li>jueves de 16 a 21 h</li><li>sábado de 16 a 20 h</li></ul>
+      <p class="rotulo">Atención presencial en San Antonio de Padua</p>
+      <!-- VALIDAR CON ROXANA: días y horarios de atención en Padua (todavía no están en la ficha). -->
+      <p>Escribime por WhatsApp y coordinamos el día y el horario.</p>
     </div>
     <figure class="papel-img giro-der" style="margin:0"><img src="img/consultorio-17.30.20.jpg" alt="El consultorio de Paso del Rey: mesa de madera, estanterías blancas y ventanal luminoso" width="1280" height="960" loading="lazy"></figure>
   </div>
@@ -322,7 +367,7 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
     <div class="faq-cat" role="group" aria-labelledby="faq-cat-2">
       <p class="titulo-grupo" id="faq-cat-2">Modalidad de atención</p>
       <div class="faq-lista">
-        <div class="faq"><h3><button type="button" id="faq-p5" aria-expanded="false" aria-controls="faq-r5">¿Dónde atendés?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r5" role="region" aria-labelledby="faq-p5"><div><p>Atiendo en forma presencial en Paso del Rey (partido de Moreno) y también en forma virtual.</p></div></div></div>
+        <div class="faq"><h3><button type="button" id="faq-p5" aria-expanded="false" aria-controls="faq-r5">¿Dónde atendés?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r5" role="region" aria-labelledby="faq-p5"><div><p>Atiendo en forma presencial en Paso del Rey (partido de Moreno) y en San Antonio de Padua, y también en forma virtual.</p></div></div></div>
         <!-- VALIDAR CON ROXANA: plataforma de videollamada y horario de atención virtual (pendientes en la ficha). -->
         <div class="faq"><h3><button type="button" id="faq-p6" aria-expanded="false" aria-controls="faq-r6">¿Cómo funcionan las sesiones virtuales?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r6" role="region" aria-labelledby="faq-p6"><div><p>Las consultas virtuales permiten realizar el encuentro a distancia mediante una plataforma de videollamada, coordinando previamente el horario.</p></div></div></div>
         <div class="faq"><h3><button type="button" id="faq-p7" aria-expanded="false" aria-controls="faq-r7">¿Cómo puedo solicitar un turno?<span class="signo" aria-hidden="true"></span></button></h3><div class="respuesta" id="faq-r7" role="region" aria-labelledby="faq-p7"><div><p>Escribime por WhatsApp para consultar disponibilidad y coordinar una primera entrevista.</p></div></div></div>
@@ -369,7 +414,7 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
         <li>tu nombre,</li>
         <li>tu teléfono,</li>
         <li>para quién es la consulta (niña o niño, adolescente, adulto o familia)</li>
-        <li>y si preferís presencial o virtual.</li>
+        <li>y si preferís presencial (en Paso del Rey o en San Antonio de Padua) o virtual.</li>
       </ul>
       <p>Si es para una niña o un niño, sumame el turno en que va a la escuela.</p>
       <p>La primera entrevista puede durar hasta una hora. Las sesiones duran 45 minutos.</p>
@@ -399,7 +444,7 @@ nav a.activa{background:var(--papel);color:var(--rosa-prof);box-shadow:0 2px 6px
     <div class="firma">
       <b>Lic. Roxana Aiello</b>
       <span>Psicóloga · M.P. 85187</span>
-      <small>Presencial en Paso del Rey y virtual</small>
+      <small>Presencial en Paso del Rey y San Antonio de Padua, y virtual</small>
     </div>
   </div>
   <p class="aviso">Vista previa para revisión. Todavía no está publicada.</p>
